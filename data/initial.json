@@ -1,0 +1,1029 @@
+{
+    "cities": [
+        {
+            "id": 1,
+            "name": "Jakarta",
+            "country": "Indonesia",
+            "latitude": null,
+            "longitude": null
+        },
+        {
+            "id": 2,
+            "name": "Yogyakarta",
+            "country": "Indonesia",
+            "latitude": null,
+            "longitude": null
+        },
+        {
+            "id": 3,
+            "name": "Leiden",
+            "country": "Netherlands",
+            "latitude": null,
+            "longitude": null
+        }
+    ],
+    "publishers": [
+        {
+            "id": 1,
+            "name": "[DEMO] Example Press",
+            "city_id": 1
+        },
+        {
+            "id": 2,
+            "name": "[DEMO] Sample Publications",
+            "city_id": 3
+        }
+    ],
+    "authors": [
+        {
+            "id": 1,
+            "name": "[DEMO] Author A"
+        },
+        {
+            "id": 2,
+            "name": "[DEMO] Author B"
+        },
+        {
+            "id": 3,
+            "name": "[DEMO] Author C"
+        },
+        {
+            "id": 4,
+            "name": "[DEMO] Author D"
+        },
+        {
+            "id": 5,
+            "name": "[DEMO] Author E"
+        },
+        {
+            "id": 6,
+            "name": "[DEMO] Author F"
+        },
+        {
+            "id": 7,
+            "name": "[DEMO] Author G"
+        },
+        {
+            "id": 8,
+            "name": "[DEMO] Author H"
+        },
+        {
+            "id": 9,
+            "name": "[DEMO] Author I"
+        }
+    ],
+    "series": [
+        {
+            "id": 1,
+            "name": "[DEMO] Introductions"
+        },
+        {
+            "id": 2,
+            "name": "[DEMO] Readers"
+        },
+        {
+            "id": 3,
+            "name": "[DEMO] Performance Studies"
+        }
+    ],
+    "languages": [
+        {
+            "id": 1,
+            "name": "English"
+        },
+        {
+            "id": 2,
+            "name": "French"
+        },
+        {
+            "id": 3,
+            "name": "Indonesian"
+        },
+        {
+            "id": 4,
+            "name": "German"
+        },
+        {
+            "id": 5,
+            "name": "Malaysian"
+        },
+        {
+            "id": 6,
+            "name": "Dutch"
+        },
+        {
+            "id": 7,
+            "name": "Balinese"
+        },
+        {
+            "id": 8,
+            "name": "Japanese"
+        },
+        {
+            "id": 9,
+            "name": "Thai"
+        },
+        {
+            "id": 10,
+            "name": "Italian"
+        },
+        {
+            "id": 11,
+            "name": "Vietnamese"
+        },
+        {
+            "id": 12,
+            "name": "Chinese"
+        },
+        {
+            "id": 13,
+            "name": "Polish"
+        },
+        {
+            "id": 14,
+            "name": "Russian"
+        },
+        {
+            "id": 15,
+            "name": "Hungarian"
+        },
+        {
+            "id": 16,
+            "name": "Tamil"
+        },
+        {
+            "id": 17,
+            "name": "Javanese"
+        },
+        {
+            "id": 18,
+            "name": "Khmer"
+        },
+        {
+            "id": 19,
+            "name": "Lao"
+        },
+        {
+            "id": 20,
+            "name": "Korean"
+        },
+        {
+            "id": 21,
+            "name": "Danish"
+        },
+        {
+            "id": 22,
+            "name": "Swedish"
+        },
+        {
+            "id": 23,
+            "name": "Pictorial"
+        },
+        {
+            "id": 24,
+            "name": "Cartographic"
+        },
+        {
+            "id": 25,
+            "name": "Semasiographic"
+        },
+        {
+            "id": 26,
+            "name": "Other"
+        }
+    ],
+    "item_types": [
+        {
+            "id": 1,
+            "name": "periodical issue"
+        },
+        {
+            "id": 2,
+            "name": "collection/exhibition catalogue"
+        },
+        {
+            "id": 3,
+            "name": "children"
+        },
+        {
+            "id": 4,
+            "name": "story"
+        },
+        {
+            "id": 5,
+            "name": "reference"
+        },
+        {
+            "id": 6,
+            "name": "instructions"
+        },
+        {
+            "id": 7,
+            "name": "guide"
+        },
+        {
+            "id": 8,
+            "name": "text"
+        },
+        {
+            "id": 9,
+            "name": "comic"
+        },
+        {
+            "id": 10,
+            "name": "intro"
+        },
+        {
+            "id": 11,
+            "name": "sale catalogue"
+        },
+        {
+            "id": 12,
+            "name": "programme"
+        },
+        {
+            "id": 13,
+            "name": "thesis"
+        },
+        {
+            "id": 14,
+            "name": "scores"
+        },
+        {
+            "id": 15,
+            "name": "chapter"
+        },
+        {
+            "id": 16,
+            "name": "article"
+        },
+        {
+            "id": 17,
+            "name": "none"
+        }
+    ],
+    "physical_media": [
+        {
+            "id": 1,
+            "name": "hardback with jacket"
+        },
+        {
+            "id": 2,
+            "name": "hardback without jacket"
+        },
+        {
+            "id": 3,
+            "name": "softback with jacket"
+        },
+        {
+            "id": 4,
+            "name": "softback without jacket"
+        },
+        {
+            "id": 5,
+            "name": "map"
+        },
+        {
+            "id": 6,
+            "name": "plates"
+        },
+        {
+            "id": 7,
+            "name": "poster"
+        },
+        {
+            "id": 8,
+            "name": "plastic poster"
+        },
+        {
+            "id": 9,
+            "name": "extracted leaves"
+        },
+        {
+            "id": 10,
+            "name": "photocopy"
+        },
+        {
+            "id": 11,
+            "name": "card deck"
+        },
+        {
+            "id": 12,
+            "name": "jigsaw puzzle"
+        },
+        {
+            "id": 13,
+            "name": "bookmark"
+        },
+        {
+            "id": 14,
+            "name": "magnetic bookmark"
+        },
+        {
+            "id": 15,
+            "name": "fridge magnet"
+        },
+        {
+            "id": 16,
+            "name": "pin"
+        },
+        {
+            "id": 17,
+            "name": "16 mm film"
+        },
+        {
+            "id": 18,
+            "name": "8 mm film"
+        },
+        {
+            "id": 19,
+            "name": "PH 78"
+        },
+        {
+            "id": 20,
+            "name": "PH 45"
+        },
+        {
+            "id": 21,
+            "name": "PH 33"
+        },
+        {
+            "id": 22,
+            "name": "MC"
+        },
+        {
+            "id": 23,
+            "name": "VHS"
+        },
+        {
+            "id": 24,
+            "name": "CD"
+        },
+        {
+            "id": 25,
+            "name": "DVD"
+        },
+        {
+            "id": 26,
+            "name": "postcard"
+        },
+        {
+            "id": 27,
+            "name": "stamp"
+        },
+        {
+            "id": 28,
+            "name": "coin"
+        },
+        {
+            "id": 29,
+            "name": "banknote"
+        },
+        {
+            "id": 30,
+            "name": "sticker"
+        },
+        {
+            "id": 31,
+            "name": "key chain"
+        },
+        {
+            "id": 32,
+            "name": "cloth"
+        },
+        {
+            "id": 33,
+            "name": "puppet"
+        },
+        {
+            "id": 34,
+            "name": "mask"
+        },
+        {
+            "id": 35,
+            "name": "painting"
+        },
+        {
+            "id": 36,
+            "name": "sculpture"
+        },
+        {
+            "id": 37,
+            "name": "musical instrument"
+        }
+    ],
+    "topics": [
+        {
+            "id": 1,
+            "name": "sculptures"
+        },
+        {
+            "id": 2,
+            "name": "statues"
+        },
+        {
+            "id": 3,
+            "name": "metal statues"
+        },
+        {
+            "id": 4,
+            "name": "rupa"
+        },
+        {
+            "id": 5,
+            "name": "photo"
+        },
+        {
+            "id": 6,
+            "name": "paintings"
+        },
+        {
+            "id": 7,
+            "name": "temples"
+        },
+        {
+            "id": 8,
+            "name": "stupa"
+        },
+        {
+            "id": 9,
+            "name": "ethnobiologic"
+        },
+        {
+            "id": 10,
+            "name": "history"
+        },
+        {
+            "id": 11,
+            "name": "writing"
+        },
+        {
+            "id": 12,
+            "name": "literature"
+        },
+        {
+            "id": 13,
+            "name": "Mahabharata"
+        },
+        {
+            "id": 14,
+            "name": "Ramayana"
+        },
+        {
+            "id": 15,
+            "name": "performing arts"
+        },
+        {
+            "id": 16,
+            "name": "gamelan"
+        },
+        {
+            "id": 17,
+            "name": "wayang"
+        },
+        {
+            "id": 18,
+            "name": "topéng"
+        },
+        {
+            "id": 19,
+            "name": "dance"
+        },
+        {
+            "id": 20,
+            "name": "dress/attire"
+        },
+        {
+            "id": 21,
+            "name": "textiles"
+        },
+        {
+            "id": 22,
+            "name": "handicrafts"
+        },
+        {
+            "id": 23,
+            "name": "kris"
+        },
+        {
+            "id": 24,
+            "name": "martial arts"
+        },
+        {
+            "id": 25,
+            "name": "body disciplines"
+        },
+        {
+            "id": 26,
+            "name": "thought"
+        },
+        {
+            "id": 27,
+            "name": "esoteric"
+        }
+    ],
+    "geographical_areas": [
+        {
+            "id": 1,
+            "name": "Asia",
+            "parent_id": null
+        },
+        {
+            "id": 2,
+            "name": "SEA",
+            "parent_id": null
+        },
+        {
+            "id": 3,
+            "name": "continental SEA",
+            "parent_id": null
+        },
+        {
+            "id": 4,
+            "name": "Burma",
+            "parent_id": null
+        },
+        {
+            "id": 5,
+            "name": "Kambuja",
+            "parent_id": null
+        },
+        {
+            "id": 6,
+            "name": "Laos",
+            "parent_id": null
+        },
+        {
+            "id": 7,
+            "name": "Thailand & Siamese orbit",
+            "parent_id": null
+        },
+        {
+            "id": 8,
+            "name": "Yunnan",
+            "parent_id": null
+        },
+        {
+            "id": 9,
+            "name": "Campa",
+            "parent_id": null
+        },
+        {
+            "id": 10,
+            "name": "Nusantara",
+            "parent_id": null
+        },
+        {
+            "id": 11,
+            "name": "Malaya",
+            "parent_id": null
+        },
+        {
+            "id": 12,
+            "name": "Sumatra",
+            "parent_id": null
+        },
+        {
+            "id": 13,
+            "name": "Java",
+            "parent_id": null
+        },
+        {
+            "id": 14,
+            "name": "Bali & Lombok",
+            "parent_id": null
+        },
+        {
+            "id": 15,
+            "name": "Borneo",
+            "parent_id": null
+        },
+        {
+            "id": 16,
+            "name": "Maharlika",
+            "parent_id": null
+        },
+        {
+            "id": 17,
+            "name": "India",
+            "parent_id": null
+        },
+        {
+            "id": 18,
+            "name": "Lanka & Maldives",
+            "parent_id": null
+        },
+        {
+            "id": 19,
+            "name": "Himalaya",
+            "parent_id": null
+        },
+        {
+            "id": 20,
+            "name": "Tibet",
+            "parent_id": null
+        },
+        {
+            "id": 21,
+            "name": "Sinosphere (CJKVM)",
+            "parent_id": null
+        }
+    ],
+    "keywords": [
+        {
+            "id": 1,
+            "name": "shadow puppet"
+        },
+        {
+            "id": 2,
+            "name": "demo"
+        },
+        {
+            "id": 3,
+            "name": "ensemble"
+        },
+        {
+            "id": 4,
+            "name": "weaving"
+        },
+        {
+            "id": 5,
+            "name": "archaeology"
+        },
+        {
+            "id": 6,
+            "name": "epic"
+        },
+        {
+            "id": 7,
+            "name": "movement"
+        },
+        {
+            "id": 8,
+            "name": "weapon"
+        },
+        {
+            "id": 9,
+            "name": "archive"
+        }
+    ],
+    "items": [
+        {
+            "id": 1,
+            "title": "[DEMO] Wayang Shadow Puppetry — An Introduction",
+            "subtitle": "Demonstration record for interface testing",
+            "publication_year": 2004,
+            "publisher_id": 1,
+            "publisher_city_id": 2,
+            "shelf_class": "399.22",
+            "item_type_id": 7,
+            "physical_medium_id": 4,
+            "description": "A demonstration bibliographic record used to exercise the catalogue interface. Replace with client-supplied catalogue data before release.",
+            "notes": "Demo only. Not a real publication.",
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": true,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 1,
+                    "role": "Author"
+                }
+            ],
+            "series": [
+                1
+            ],
+            "languages": [
+                1
+            ],
+            "topics": [
+                15,
+                17
+            ],
+            "geographical_areas": [
+                13
+            ],
+            "keywords": [
+                1,
+                2
+            ]
+        },
+        {
+            "id": 2,
+            "title": "[DEMO] Gamelan Ensembles of Java and Bali",
+            "subtitle": null,
+            "publication_year": 1998,
+            "publisher_id": 2,
+            "publisher_city_id": 3,
+            "shelf_class": "781.91",
+            "item_type_id": 8,
+            "physical_medium_id": 1,
+            "description": "Demonstration record illustrating multiple geographical areas and topics.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": true,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 2,
+                    "role": "Author"
+                },
+                {
+                    "id": 3,
+                    "role": "Author"
+                }
+            ],
+            "series": [],
+            "languages": [
+                1,
+                3
+            ],
+            "topics": [
+                16,
+                19
+            ],
+            "geographical_areas": [
+                13,
+                14
+            ],
+            "keywords": [
+                2,
+                3
+            ]
+        },
+        {
+            "id": 3,
+            "title": "[DEMO] Textiles of Nusantara: A Reader",
+            "subtitle": null,
+            "publication_year": 2011,
+            "publisher_id": 1,
+            "publisher_city_id": 1,
+            "shelf_class": "391.09",
+            "item_type_id": 2,
+            "physical_medium_id": 3,
+            "description": "Demonstration record for the topic and geography facets.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": true,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 4,
+                    "role": "Author"
+                }
+            ],
+            "series": [
+                2
+            ],
+            "languages": [
+                1
+            ],
+            "topics": [
+                21,
+                22
+            ],
+            "geographical_areas": [
+                10,
+                12
+            ],
+            "keywords": [
+                2,
+                4
+            ]
+        },
+        {
+            "id": 4,
+            "title": "[DEMO] Temples and Stupa of Ancient Java",
+            "subtitle": null,
+            "publication_year": 1987,
+            "publisher_id": 2,
+            "publisher_city_id": 3,
+            "shelf_class": "709.598",
+            "item_type_id": 5,
+            "physical_medium_id": 2,
+            "description": "Demonstration record showing a single topic with nested geography.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": true,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 5,
+                    "role": "Author"
+                }
+            ],
+            "series": [],
+            "languages": [
+                6
+            ],
+            "topics": [
+                1,
+                7,
+                8
+            ],
+            "geographical_areas": [
+                1,
+                13
+            ],
+            "keywords": [
+                2,
+                5
+            ]
+        },
+        {
+            "id": 5,
+            "title": "[DEMO] Ramayana in Performance",
+            "subtitle": null,
+            "publication_year": 2016,
+            "publisher_id": 1,
+            "publisher_city_id": 1,
+            "shelf_class": "398.22",
+            "item_type_id": 15,
+            "physical_medium_id": 10,
+            "description": "Demonstration record with multiple series assignments.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": false,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 6,
+                    "role": "Author"
+                }
+            ],
+            "series": [
+                2,
+                3
+            ],
+            "languages": [
+                1
+            ],
+            "topics": [
+                14,
+                15
+            ],
+            "geographical_areas": [
+                13,
+                14,
+                17
+            ],
+            "keywords": [
+                2,
+                6
+            ]
+        },
+        {
+            "id": 6,
+            "title": "[DEMO] A Field Guide to Balinese Dance",
+            "subtitle": null,
+            "publication_year": 2009,
+            "publisher_id": 1,
+            "publisher_city_id": 2,
+            "shelf_class": "793.3",
+            "item_type_id": 6,
+            "physical_medium_id": 4,
+            "description": "Demonstration record illustrating the photo topic and pictorial language.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": false,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 7,
+                    "role": "Author"
+                }
+            ],
+            "series": [],
+            "languages": [
+                7,
+                23
+            ],
+            "topics": [
+                5,
+                19
+            ],
+            "geographical_areas": [
+                14
+            ],
+            "keywords": [
+                2,
+                7
+            ]
+        },
+        {
+            "id": 7,
+            "title": "[DEMO] Kris: Art and Symbol",
+            "subtitle": null,
+            "publication_year": 1993,
+            "publisher_id": 2,
+            "publisher_city_id": 3,
+            "shelf_class": "739.7",
+            "item_type_id": 2,
+            "physical_medium_id": 6,
+            "description": "Demonstration record for the kris topic and plate media.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": false,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 8,
+                    "role": "Author"
+                }
+            ],
+            "series": [],
+            "languages": [
+                4
+            ],
+            "topics": [
+                3,
+                23,
+                27
+            ],
+            "geographical_areas": [
+                10,
+                11
+            ],
+            "keywords": [
+                2,
+                8
+            ]
+        },
+        {
+            "id": 8,
+            "title": "[DEMO] Colonial-period Photographs of Sumatra",
+            "subtitle": null,
+            "publication_year": 1976,
+            "publisher_id": 2,
+            "publisher_city_id": 3,
+            "shelf_class": "770.598",
+            "item_type_id": 1,
+            "physical_medium_id": 26,
+            "description": "Demonstration record illustrating historical photo collections.",
+            "notes": null,
+            "cover_image": null,
+            "availability_status": "demo",
+            "is_featured": false,
+            "created_at": "2026-12-22T13:00:52+00:00",
+            "updated_at": "2026-12-22T13:00:52+00:00",
+            "authors": [
+                {
+                    "id": 9,
+                    "role": "Author"
+                }
+            ],
+            "series": [],
+            "languages": [
+                1
+            ],
+            "topics": [
+                5,
+                10
+            ],
+            "geographical_areas": [
+                2,
+                12
+            ],
+            "keywords": [
+                2,
+                9
+            ]
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "name": "The Cinta Library Administrator",
+            "email": "admin@pustaka.cint.asia",
+            "password": "$2y$12$mCw4hgpXRjFqzZdmsuzEXewRemavVlh7EWZ3cnGLQjdm/gidIbSnu",
+            "is_admin": true
+        }
+    ],
+    "next_ids": {
+        "cities": 4,
+        "publishers": 3,
+        "authors": 10,
+        "series": 4,
+        "languages": 27,
+        "item_types": 18,
+        "physical_media": 38,
+        "topics": 28,
+        "geographical_areas": 22,
+        "keywords": 10,
+        "items": 9,
+        "users": 2
+    }
+}

@@ -1,0 +1,638 @@
+{
+    "en": {
+        "nav": {
+            "home": "Home",
+            "catalogue": "Catalogue",
+            "authors": "Authors",
+            "topics": "Topics",
+            "about": "About",
+            "contact": "Contact",
+            "series": "Series",
+            "geography": "Geography",
+            "languages": "Languages",
+            "item_types": "Item types",
+            "physical_media": "Physical media",
+            "admin": "Admin",
+            "administration": "Administration",
+            "menu": "Menu",
+            "primary": "Primary navigation",
+            "mobile": "Mobile navigation",
+            "language": "Language",
+            "language_help": "Switch site language",
+            "search_catalogue": "Search the catalogue",
+            "home_aria": "The Cinta Library home"
+        },
+        "footer": {
+            "tagline": "An editorial catalogue for Southeast Asian cultures, arts, and music.",
+            "browse": "Browse",
+            "collection": "Collection",
+            "project": "Project",
+            "copyright": "© :year The Cinta Library. An informational catalogue; no lending or payments."
+        },
+        "common": {
+            "search": "Search",
+            "clear": "Clear",
+            "clear_search": "Clear search",
+            "clear_all": "Clear all",
+            "reset": "Reset",
+            "apply_filters": "Apply filters",
+            "filters": "Filters",
+            "open_catalogue": "Open catalogue",
+            "all_records": "All records",
+            "view_catalogue": "View the catalogue",
+            "explore_catalogue": "Explore the catalogue",
+            "browse_authors": "Browse authors",
+            "browse_topics": "Browse topics",
+            "records": "{0} records|{1} record|[2,*] records",
+            "terms": "{0} terms|{1} term|[2,*] terms",
+            "filters_active": "{1} :count filter active|[2,*] :count filters active",
+            "not_recorded": "Not recorded",
+            "no_cover": "No cover",
+            "untitled": "Untitled record",
+            "close_filters": "Close filters",
+            "skip_to_content": "Skip to content",
+            "pagination": "Pagination",
+            "previous": "Previous",
+            "next": "Next",
+            "showing": "Showing",
+            "of": "of",
+            "close": "Close"
+        },
+        "home": {
+            "eyebrow": "The Cinta Library",
+            "title": "A growing collection of Southeast Asian cultures, arts, and music.",
+            "lead": "Search the catalogue, follow a subject, or browse the vocabulary that describes the collection.",
+            "search_label": "Search the catalogue",
+            "search_placeholder": "Search titles, authors, topics, keywords...",
+            "search_button": "Search catalogue",
+            "browse_eyebrow": "Browse the collection",
+            "browse_title": "Follow a thread",
+            "new_eyebrow": "New in the catalogue",
+            "recent_title": "Recently catalogued",
+            "previous": "Previous items",
+            "next": "Next items",
+            "empty_recent": "No items have been catalogued yet.",
+            "selected_eyebrow": "From the shelves",
+            "selected_title": "Selected from the collection"
+        },
+        "catalogue": {
+            "eyebrow": "The collection",
+            "title": "Catalogue",
+            "lead": "Search and browse the bibliographic records of The Cinta Library.",
+            "search_label": "Search the catalogue",
+            "search_placeholder": "Search titles, authors, topics, keywords...",
+            "search_button": "Search",
+            "for_query": "for",
+            "sort": "Sort",
+            "sort_title": "Title",
+            "sort_author": "Author",
+            "sort_year": "Year",
+            "layout": "Result layout",
+            "list": "List",
+            "grid": "Grid",
+            "active_filters": "Active filters:",
+            "remove_filter": "Remove filter :name",
+            "remove_search": "Remove search query",
+            "search_filter": "Search: \":query\"",
+            "filters_help": "Refine the catalogue results.",
+            "filter_group": "Filter :label",
+            "filter_placeholder": "Filter :label...",
+            "no_terms": "No terms recorded.",
+            "no_matches": "No matches.",
+            "no_results": "No records found",
+            "no_results_help": "Try a different search term, or remove some filters.",
+            "clear_search_filters": "Clear search and filters",
+            "show_empty": "Show empty terms",
+            "hide_empty": "Hide empty terms",
+            "none_label": "None",
+            "filter_labels": {
+                "authors": "Authors",
+                "series": "Series",
+                "topics": "Topics",
+                "geo": "Geographical areas",
+                "languages": "Languages",
+                "item_types": "Item types",
+                "media": "Physical media",
+                "publishers": "Publishers",
+                "keywords": "Keywords",
+                "years": "Publication years",
+                "shelf_classes": "Shelf classes"
+            }
+        },
+        "show": {
+            "breadcrumb": "Catalogue",
+            "about_record": "About this record",
+            "meta": {
+                "publisher": "Publisher",
+                "year": "Publication year",
+                "place": "Place of publication",
+                "shelf": "Shelf class",
+                "type": "Item type",
+                "medium": "Physical medium",
+                "language": "Language",
+                "series": "Series"
+            },
+            "topics": "Topics",
+            "geo": "Geographical areas",
+            "keywords": "Keywords",
+            "description": "Description",
+            "notes": "Notes / Reviews & Recommendations",
+            "related": "Related records"
+        },
+        "browse": {
+            "eyebrow": "Browse the collection",
+            "search_list": "Search within this list",
+            "search_placeholder": "Search within this list...",
+            "no_matches": "No matching terms. Try a different search.",
+            "no_entries": "No entries have been added yet.",
+            "authors": {
+                "title": "Authors",
+                "description": "Browse the catalogue by author."
+            },
+            "series": {
+                "title": "Series",
+                "description": "Browse the catalogue by series."
+            },
+            "topics": {
+                "title": "Topics",
+                "description": "Browse the catalogue by subject."
+            },
+            "geo": {
+                "title": "Geographical Areas",
+                "description": "Browse the catalogue by geographical area."
+            },
+            "languages": {
+                "title": "Languages",
+                "description": "Browse the catalogue by language."
+            },
+            "item_types": {
+                "title": "Item Types",
+                "description": "Browse the catalogue by type of item."
+            },
+            "media": {
+                "title": "Physical Media",
+                "description": "Browse the catalogue by physical medium."
+            },
+            "publishers": {
+                "title": "Publishers",
+                "description": "Browse the catalogue by publisher."
+            },
+            "count": ":count :label"
+        },
+        "about": {
+            "eyebrow": "About the library",
+            "title": "A library catalogue for Southeast Asian cultures and the arts",
+            "lead": "An editorial, public catalogue for discovering books and materials on Southeast Asian cultures, music, and the arts.",
+            "p1": "The Cinta Library is an online public access catalogue for a collection of books and materials on Southeast Asian cultures, arts, music, and beyond. It is designed as an editorial, quiet space for discovery: the cover and the bibliographic record come first.",
+            "p2": "The catalogue uses controlled vocabularies for authors, series, topics, geographical areas, languages, item types, and physical media. This makes it possible to browse the collection in several ways while keeping each record consistent and extendable.",
+            "p3": "This release focuses on search, browsing, and detailed catalogue records. An interactive geographical map and additional language versions are planned for a later phase; the underlying data is already prepared for them.",
+            "note": "The library is an informative catalogue rather than a lending system. There are no reader accounts, loans, or payments — only records to discover.",
+            "explore": "Explore further"
+        },
+        "contact": {
+            "eyebrow": "The library",
+            "title": "Get in touch",
+            "lead": "Questions about The Cinta Library, the collection, or the catalogue.",
+            "p1": "Contact details for The Cinta Library will be provided by the library before the public release. No address or telephone number is shown here yet so that no unverified information is published.",
+            "p2": "In the meantime, the catalogue is fully browsable and searchable. The About page explains the scope of the collection and the development phases of the project.",
+            "note": "For now, the best way to explore is through the catalogue and browse pages.",
+            "elsewhere": "Elsewhere",
+            "explore": "Explore",
+            "about_link": "About The Cinta Library"
+        },
+        "auth": {
+            "eyebrow": "Administration",
+            "title": "Sign in",
+            "lead": "Administrator access is required to manage the catalogue.",
+            "email": "Email address",
+            "password": "Password",
+            "remember": "Remember me",
+            "submit": "Sign in",
+            "dev_note": "Development credentials must be changed before production use."
+        }
+    },
+    "id": {
+        "nav": {
+            "home": "Beranda",
+            "catalogue": "Katalog",
+            "authors": "Penulis",
+            "topics": "Topik",
+            "about": "Tentang",
+            "contact": "Kontak",
+            "series": "Seri",
+            "geography": "Geografi",
+            "languages": "Bahasa",
+            "item_types": "Jenis item",
+            "physical_media": "Media fisik",
+            "admin": "Admin",
+            "administration": "Administrasi",
+            "menu": "Menu",
+            "primary": "Navigasi utama",
+            "mobile": "Navigasi seluler",
+            "language": "Bahasa",
+            "language_help": "Ganti bahasa situs",
+            "search_catalogue": "Cari katalog",
+            "home_aria": "Beranda The Cinta Library"
+        },
+        "footer": {
+            "tagline": "Katalog editorial untuk budaya, seni, dan musik Asia Tenggara.",
+            "browse": "Jelajahi",
+            "collection": "Koleksi",
+            "project": "Proyek",
+            "copyright": "© :year The Cinta Library. Katalog informasi; tanpa peminjaman atau pembayaran."
+        },
+        "common": {
+            "search": "Cari",
+            "clear": "Hapus",
+            "clear_search": "Hapus pencarian",
+            "clear_all": "Hapus semua",
+            "reset": "Atur ulang",
+            "apply_filters": "Terapkan filter",
+            "filters": "Filter",
+            "open_catalogue": "Buka katalog",
+            "all_records": "Semua entri",
+            "view_catalogue": "Lihat katalog",
+            "explore_catalogue": "Jelajahi katalog",
+            "browse_authors": "Jelajahi penulis",
+            "browse_topics": "Jelajahi topik",
+            "records": "{0} entri|{1} entri|[2,*] entri",
+            "terms": "{0} istilah|{1} istilah|[2,*] istilah",
+            "filters_active": "{1} :count filter aktif|[2,*] :count filter aktif",
+            "not_recorded": "Tidak tercatat",
+            "no_cover": "Tanpa sampul",
+            "untitled": "Entri tanpa judul",
+            "close_filters": "Tutup filter",
+            "skip_to_content": "Lewati ke konten",
+            "pagination": "Paginasi",
+            "previous": "Sebelumnya",
+            "next": "Berikutnya",
+            "showing": "Menampilkan",
+            "of": "dari",
+            "close": "Tutup"
+        },
+        "home": {
+            "eyebrow": "The Cinta Library",
+            "title": "Koleksi yang terus bertumbuh tentang budaya, seni, dan musik Asia Tenggara.",
+            "lead": "Cari di katalog, ikuti sebuah subjek, atau jelajahi kosakata yang menggambarkan koleksi ini.",
+            "search_label": "Cari katalog",
+            "search_placeholder": "Cari judul, penulis, topik, kata kunci...",
+            "search_button": "Cari katalog",
+            "browse_eyebrow": "Jelajahi koleksi",
+            "browse_title": "Ikuti sebuah benang",
+            "new_eyebrow": "Baru di katalog",
+            "recent_title": "Baru dikatalogkan",
+            "previous": "Item sebelumnya",
+            "next": "Item berikutnya",
+            "empty_recent": "Belum ada item yang dikatalogkan.",
+            "selected_eyebrow": "Dari rak",
+            "selected_title": "Pilihan dari koleksi"
+        },
+        "catalogue": {
+            "eyebrow": "Koleksi",
+            "title": "Katalog",
+            "lead": "Cari dan jelajahi rekaman bibliografis The Cinta Library.",
+            "search_label": "Cari katalog",
+            "search_placeholder": "Cari judul, penulis, topik, kata kunci...",
+            "search_button": "Cari",
+            "for_query": "untuk",
+            "sort": "Urutkan",
+            "sort_title": "Judul",
+            "sort_author": "Penulis",
+            "sort_year": "Tahun",
+            "layout": "Tata letak hasil",
+            "list": "Daftar",
+            "grid": "Grid",
+            "active_filters": "Filter aktif:",
+            "remove_filter": "Hapus filter :name",
+            "remove_search": "Hapus pencarian",
+            "search_filter": "Pencarian: \":query\"",
+            "filters_help": "Persempit hasil katalog.",
+            "filter_group": "Filter :label",
+            "filter_placeholder": "Filter :label...",
+            "no_terms": "Belum ada istilah.",
+            "no_matches": "Tidak ada yang cocok.",
+            "no_results": "Tidak ada entri ditemukan",
+            "no_results_help": "Coba kata kunci lain, atau hapus beberapa filter.",
+            "clear_search_filters": "Hapus pencarian dan filter",
+            "show_empty": "Tampilkan istilah kosong",
+            "hide_empty": "Sembunyikan istilah kosong",
+            "none_label": "Tidak ada",
+            "filter_labels": {
+                "authors": "Penulis",
+                "series": "Seri",
+                "topics": "Topik",
+                "geo": "Wilayah geografis",
+                "languages": "Bahasa",
+                "item_types": "Jenis item",
+                "media": "Media fisik",
+                "publishers": "Penerbit",
+                "keywords": "Kata kunci",
+                "years": "Tahun terbit",
+                "shelf_classes": "Kelas rak"
+            }
+        },
+        "show": {
+            "breadcrumb": "Katalog",
+            "about_record": "Tentang entri ini",
+            "meta": {
+                "publisher": "Penerbit",
+                "year": "Tahun terbit",
+                "place": "Tempat terbit",
+                "shelf": "Kelas rak",
+                "type": "Jenis item",
+                "medium": "Media fisik",
+                "language": "Bahasa",
+                "series": "Seri"
+            },
+            "topics": "Topik",
+            "geo": "Wilayah geografis",
+            "keywords": "Kata kunci",
+            "description": "Deskripsi",
+            "notes": "Catatan / Ulasan & Rekomendasi",
+            "related": "Entri terkait"
+        },
+        "browse": {
+            "eyebrow": "Jelajahi koleksi",
+            "search_list": "Cari dalam daftar ini",
+            "search_placeholder": "Cari dalam daftar ini...",
+            "no_matches": "Tidak ada istilah yang cocok. Coba pencarian lain.",
+            "no_entries": "Belum ada entri yang ditambahkan.",
+            "authors": {
+                "title": "Penulis",
+                "description": "Jelajahi katalog berdasarkan penulis."
+            },
+            "series": {
+                "title": "Seri",
+                "description": "Jelajahi katalog berdasarkan seri."
+            },
+            "topics": {
+                "title": "Topik",
+                "description": "Jelajahi katalog berdasarkan subjek."
+            },
+            "geo": {
+                "title": "Wilayah Geografis",
+                "description": "Jelajahi katalog berdasarkan wilayah geografis."
+            },
+            "languages": {
+                "title": "Bahasa",
+                "description": "Jelajahi katalog berdasarkan bahasa."
+            },
+            "item_types": {
+                "title": "Jenis Item",
+                "description": "Jelajahi katalog berdasarkan jenis item."
+            },
+            "media": {
+                "title": "Media Fisik",
+                "description": "Jelajahi katalog berdasarkan media fisik."
+            },
+            "publishers": {
+                "title": "Penerbit",
+                "description": "Telusuri katalog berdasarkan penerbit."
+            },
+            "count": ":count :label"
+        },
+        "about": {
+            "eyebrow": "Tentang perpustakaan",
+            "title": "Katalog perpustakaan untuk budaya dan seni Asia Tenggara",
+            "lead": "Katalog publik yang editorial untuk menemukan buku dan materi tentang budaya, musik, dan seni Asia Tenggara.",
+            "p1": "The Cinta Library adalah katalog akses publik daring untuk koleksi buku dan materi tentang budaya, seni, musik Asia Tenggara, dan lainnya. Katalog ini dirancang sebagai ruang editorial yang tenang untuk penemuan: sampul dan rekaman bibliografis adalah yang utama.",
+            "p2": "Katalog ini menggunakan kosakata terkontrol untuk penulis, seri, topik, wilayah geografis, bahasa, jenis item, dan media fisik. Ini memungkinkan koleksi dijelajahi dengan berbagai cara sambil menjaga setiap rekaman tetap konsisten dan dapat dikembangkan.",
+            "p3": "Rilis ini berfokus pada pencarian, penjelajahan, dan rekaman katalog yang rinci. Peta geografis interaktif dan versi bahasa tambahan direncanakan untuk tahap berikutnya; data dasarnya sudah disiapkan untuk itu.",
+            "note": "Perpustakaan ini adalah katalog informatif, bukan sistem peminjaman. Tidak ada akun pembaca, peminjaman, atau pembayaran — hanya rekaman untuk ditemukan.",
+            "explore": "Jelajahi lebih lanjut"
+        },
+        "contact": {
+            "eyebrow": "Perpustakaan",
+            "title": "Hubungi kami",
+            "lead": "Pertanyaan tentang The Cinta Library, koleksi, atau katalog.",
+            "p1": "Detail kontak The Cinta Library akan disediakan oleh perpustakaan sebelum rilis publik. Belum ada alamat atau nomor telepon yang ditampilkan agar tidak ada informasi yang belum terverifikasi dipublikasikan.",
+            "p2": "Sementara itu, katalog dapat dijelajahi dan dicari sepenuhnya. Halaman Tentang menjelaskan cakupan koleksi dan tahap pengembangan proyek.",
+            "note": "Untuk saat ini, cara terbaik untuk menjelajah adalah melalui katalog dan halaman jelajah.",
+            "elsewhere": "Di tempat lain",
+            "explore": "Jelajahi",
+            "about_link": "Tentang The Cinta Library"
+        },
+        "auth": {
+            "eyebrow": "Administrasi",
+            "title": "Masuk",
+            "lead": "Akses administrator diperlukan untuk mengelola katalog.",
+            "email": "Alamat email",
+            "password": "Kata sandi",
+            "remember": "Ingat saya",
+            "submit": "Masuk",
+            "dev_note": "Kredensial pengembangan harus diubah sebelum penggunaan produksi."
+        }
+    },
+    "fr": {
+        "nav": {
+            "home": "Accueil",
+            "catalogue": "Catalogue",
+            "authors": "Auteurs",
+            "topics": "Sujets",
+            "about": "À propos",
+            "contact": "Contact",
+            "series": "Séries",
+            "geography": "Géographie",
+            "languages": "Langues",
+            "item_types": "Types de document",
+            "physical_media": "Supports physiques",
+            "admin": "Admin",
+            "administration": "Administration",
+            "menu": "Menu",
+            "primary": "Navigation principale",
+            "mobile": "Navigation mobile",
+            "language": "Langue",
+            "language_help": "Changer la langue du site",
+            "search_catalogue": "Rechercher dans le catalogue",
+            "home_aria": "Accueil de The Cinta Library"
+        },
+        "footer": {
+            "tagline": "Un catalogue éditorial pour les cultures, les arts et la musique d’Asie du Sud-Est.",
+            "browse": "Parcourir",
+            "collection": "Collection",
+            "project": "Projet",
+            "copyright": "© :year The Cinta Library. Catalogue informatif ; sans prêt ni paiement."
+        },
+        "common": {
+            "search": "Rechercher",
+            "clear": "Effacer",
+            "clear_search": "Effacer la recherche",
+            "clear_all": "Tout effacer",
+            "reset": "Réinitialiser",
+            "apply_filters": "Appliquer les filtres",
+            "filters": "Filtres",
+            "open_catalogue": "Ouvrir le catalogue",
+            "all_records": "Toutes les notices",
+            "view_catalogue": "Voir le catalogue",
+            "explore_catalogue": "Explorer le catalogue",
+            "browse_authors": "Parcourir les auteurs",
+            "browse_topics": "Parcourir les sujets",
+            "records": "{0} notices|{1} notice|[2,*] notices",
+            "terms": "{0} termes|{1} terme|[2,*] termes",
+            "filters_active": "{1} :count filtre actif|[2,*] :count filtres actifs",
+            "not_recorded": "Non renseigné",
+            "no_cover": "Pas de couverture",
+            "untitled": "Notice sans titre",
+            "close_filters": "Fermer les filtres",
+            "skip_to_content": "Aller au contenu",
+            "pagination": "Pagination",
+            "previous": "Précédent",
+            "next": "Suivant",
+            "showing": "Affichage de",
+            "of": "sur",
+            "close": "Fermer"
+        },
+        "home": {
+            "eyebrow": "The Cinta Library",
+            "title": "Une collection en croissance sur les cultures, les arts et la musique d’Asie du Sud-Est.",
+            "lead": "Recherchez dans le catalogue, suivez un sujet ou parcourez le vocabulaire qui décrit la collection.",
+            "search_label": "Rechercher dans le catalogue",
+            "search_placeholder": "Rechercher titres, auteurs, sujets, mots-clés...",
+            "search_button": "Rechercher",
+            "browse_eyebrow": "Parcourir la collection",
+            "browse_title": "Suivre un fil",
+            "new_eyebrow": "Nouveautés du catalogue",
+            "recent_title": "Récemment catalogués",
+            "previous": "Éléments précédents",
+            "next": "Éléments suivants",
+            "empty_recent": "Aucun document n’a encore été catalogué.",
+            "selected_eyebrow": "Des rayons",
+            "selected_title": "Sélection de la collection"
+        },
+        "catalogue": {
+            "eyebrow": "La collection",
+            "title": "Catalogue",
+            "lead": "Recherchez et parcourez les notices bibliographiques de The Cinta Library.",
+            "search_label": "Rechercher dans le catalogue",
+            "search_placeholder": "Rechercher titres, auteurs, sujets, mots-clés...",
+            "search_button": "Rechercher",
+            "for_query": "pour",
+            "sort": "Trier",
+            "sort_title": "Titre",
+            "sort_author": "Auteur",
+            "sort_year": "Année",
+            "layout": "Affichage des résultats",
+            "list": "Liste",
+            "grid": "Grille",
+            "active_filters": "Filtres actifs :",
+            "remove_filter": "Retirer le filtre :name",
+            "remove_search": "Retirer la recherche",
+            "search_filter": "Recherche : \":query\"",
+            "filters_help": "Affiner les résultats du catalogue.",
+            "filter_group": "Filtrer :label",
+            "filter_placeholder": "Filtrer :label...",
+            "no_terms": "Aucun terme enregistré.",
+            "no_matches": "Aucune correspondance.",
+            "no_results": "Aucune notice trouvée",
+            "no_results_help": "Essayez un autre terme ou retirez certains filtres.",
+            "clear_search_filters": "Effacer la recherche et les filtres",
+            "show_empty": "Afficher les termes vides",
+            "hide_empty": "Masquer les termes vides",
+            "none_label": "Aucun",
+            "filter_labels": {
+                "authors": "Auteurs",
+                "series": "Séries",
+                "topics": "Sujets",
+                "geo": "Zones géographiques",
+                "languages": "Langues",
+                "item_types": "Types de document",
+                "media": "Supports physiques",
+                "publishers": "Éditeurs",
+                "keywords": "Mots-clés",
+                "years": "Années de publication",
+                "shelf_classes": "Cotes"
+            }
+        },
+        "show": {
+            "breadcrumb": "Catalogue",
+            "about_record": "À propos de cette notice",
+            "meta": {
+                "publisher": "Éditeur",
+                "year": "Année de publication",
+                "place": "Lieu de publication",
+                "shelf": "Cote",
+                "type": "Type de document",
+                "medium": "Support physique",
+                "language": "Langue",
+                "series": "Série"
+            },
+            "topics": "Sujets",
+            "geo": "Zones géographiques",
+            "keywords": "Mots-clés",
+            "description": "Description",
+            "notes": "Notes / Avis et recommandations",
+            "related": "Notices associées"
+        },
+        "browse": {
+            "eyebrow": "Parcourir la collection",
+            "search_list": "Rechercher dans cette liste",
+            "search_placeholder": "Rechercher dans cette liste...",
+            "no_matches": "Aucun terme correspondant. Essayez une autre recherche.",
+            "no_entries": "Aucune entrée n’a encore été ajoutée.",
+            "authors": {
+                "title": "Auteurs",
+                "description": "Parcourir le catalogue par auteur."
+            },
+            "series": {
+                "title": "Séries",
+                "description": "Parcourir le catalogue par série."
+            },
+            "topics": {
+                "title": "Sujets",
+                "description": "Parcourir le catalogue par sujet."
+            },
+            "geo": {
+                "title": "Zones géographiques",
+                "description": "Parcourir le catalogue par zone géographique."
+            },
+            "languages": {
+                "title": "Langues",
+                "description": "Parcourir le catalogue par langue."
+            },
+            "item_types": {
+                "title": "Types de document",
+                "description": "Parcourir le catalogue par type de document."
+            },
+            "media": {
+                "title": "Supports physiques",
+                "description": "Parcourir le catalogue par support physique."
+            },
+            "publishers": {
+                "title": "Éditeurs",
+                "description": "Parcourir le catalogue par éditeur."
+            },
+            "count": ":count :label"
+        },
+        "about": {
+            "eyebrow": "À propos de la bibliothèque",
+            "title": "Un catalogue de bibliothèque pour les cultures et les arts d’Asie du Sud-Est",
+            "lead": "Un catalogue public et éditorial pour découvrir des livres et des documents sur les cultures, la musique et les arts d’Asie du Sud-Est.",
+            "p1": "The Cinta Library est un catalogue en ligne à accès public pour une collection de livres et de documents sur les cultures, les arts, la musique d’Asie du Sud-Est et au-delà. Il est conçu comme un espace éditorial calme pour la découverte : la couverture et la notice bibliographique viennent d’abord.",
+            "p2": "Le catalogue utilise des vocabulaires contrôlés pour les auteurs, séries, sujets, zones géographiques, langues, types de document et supports physiques. Cela permet de parcourir la collection de plusieurs manières tout en gardant chaque notice cohérente et extensible.",
+            "p3": "Cette version se concentre sur la recherche, la navigation et les notices détaillées. Une carte géographique interactive et des versions linguistiques supplémentaires sont prévues pour une phase ultérieure ; les données sous-jacentes sont déjà prêtes.",
+            "note": "La bibliothèque est un catalogue informatif, et non un système de prêt. Il n’y a pas de comptes lecteurs, de prêts ni de paiements — seulement des notices à découvrir.",
+            "explore": "Explorer davantage"
+        },
+        "contact": {
+            "eyebrow": "La bibliothèque",
+            "title": "Nous contacter",
+            "lead": "Des questions sur The Cinta Library, la collection ou le catalogue.",
+            "p1": "Les coordonnées de The Cinta Library seront fournies par la bibliothèque avant la mise en ligne publique. Aucune adresse ni numéro de téléphone n’est affiché pour éviter de publier des informations non vérifiées.",
+            "p2": "En attendant, le catalogue est entièrement consultable et consultable par recherche. La page À propos explique la portée de la collection et les phases de développement du projet.",
+            "note": "Pour l’instant, la meilleure façon d’explorer est de passer par le catalogue et les pages de navigation.",
+            "elsewhere": "Ailleurs",
+            "explore": "Explorer",
+            "about_link": "À propos de The Cinta Library"
+        },
+        "auth": {
+            "eyebrow": "Administration",
+            "title": "Connexion",
+            "lead": "L’accès administrateur est requis pour gérer le catalogue.",
+            "email": "Adresse e-mail",
+            "password": "Mot de passe",
+            "remember": "Se souvenir de moi",
+            "submit": "Se connecter",
+            "dev_note": "Les identifiants de développement doivent être modifiés avant la mise en production."
+        }
+    }
+}
