@@ -16,34 +16,83 @@ function serialize<T>(task: () => Promise<T>): Promise<T> {
   return next;
 }
 
-async function ensureStoreFile(): Promise<void> {
-  await mkdir(DATA_DIR, { recursive: true });
-  await mkdir(UPLOADS_DIR, { recursive: true });
-  let exists = true;
+function isReadOnlyFsError(error: unknown): boolean {
+  const code = (error as NodeJS.ErrnoException | undefined)?.code;
+  return code === "EROFS" || code === "EACCES" || code === "EPERM";
+}
+
+async function tryMkdir(dir: string): Promise<void> {
   try {
-    await readFile(STORE_PATH);
-  } catch {
-    exists = false;
+    await mkdir(dir, { recursive: true });
+  } catch (error) {
+    // Existing/read-only dirs are fine on serverless deployments (e.g. Vercel).
+    if (!isReadOnlyFsError(error)) throw error;
   }
-  if (!exists) {
-    await copyFile(INITIAL_PATH, STORE_PATH);
-    const store = JSON.parse(await readFile(STORE_PATH, "utf8")) as Store;
-    // The original Laravel seeder stores a bcrypt hash; convert the seeded dev
-    // credential to the standalone scrypt hash so the same credentials work here.
+}
+
+async function readJsonFile<T>(filePath: string): Promise<T | null> {
+  try {
+    return JSON.parse(await readFile(filePath, "utf8")) as T;
+  } catch (error) {
+    const code = (error as NodeJS.ErrnoException | undefined)?.code;
+    if (code === "ENOENT") return null;
+    throw error;
+  }
+}
+
+async function ensureStoreFile(): Promise<Store> {
+  await tryMkdir(DATA_DIR);
+  await tryMkdir(UPLOADS_DIR);
+
+  const existing = await readJsonFile<Store>(STORE_PATH);
+  if (existing) {
+    // Migrate seeded bcrypt hashes to scrypt when possible (best effort).
     let changed = false;
-    for (const user of store.users) {
+    for (const user of existing.users) {
       if (user.password.startsWith("$2")) {
         user.password = hashPassword("change-me-immediately");
         changed = true;
       }
     }
-    if (changed) await writeFile(STORE_PATH, JSON.stringify(store, null, 2), "utf8");
+    if (changed) {
+      try {
+        await writeFile(STORE_PATH, JSON.stringify(existing, null, 2), "utf8");
+      } catch (error) {
+        if (!isReadOnlyFsError(error)) throw error;
+        // Keep migrated store in-memory for this invocation.
+      }
+    }
+    return existing;
   }
+
+  const initial = await readJsonFile<Store>(INITIAL_PATH);
+  if (!initial) {
+    throw new Error(`Store not found. Expected ${STORE_PATH} or ${INITIAL_PATH}.`);
+  }
+
+  let changed = false;
+  for (const user of initial.users) {
+    if (user.password.startsWith("$2")) {
+      user.password = hashPassword("change-me-immediately");
+      changed = true;
+    }
+  }
+
+  // Best-effort persist for local dev; on read-only FS serve the initial data.
+  try {
+    await copyFile(INITIAL_PATH, STORE_PATH);
+    if (changed) {
+      await writeFile(STORE_PATH, JSON.stringify(initial, null, 2), "utf8");
+    }
+  } catch (error) {
+    if (!isReadOnlyFsError(error)) throw error;
+  }
+
+  return initial;
 }
 
 export async function readStore(): Promise<Store> {
-  await ensureStoreFile();
-  return JSON.parse(await readFile(STORE_PATH, "utf8")) as Store;
+  return ensureStoreFile();
 }
 
 export async function mutateStore<T>(fn: (store: Store) => T | Promise<T>): Promise<T> {
@@ -51,8 +100,17 @@ export async function mutateStore<T>(fn: (store: Store) => T | Promise<T>): Prom
     const store = await readStore();
     const result = await fn(store);
     const tmp = `${STORE_PATH}.${process.pid}.tmp`;
-    await writeFile(tmp, JSON.stringify(store, null, 2), "utf8");
-    await rename(tmp, STORE_PATH);
+    try {
+      await writeFile(tmp, JSON.stringify(store, null, 2), "utf8");
+      await rename(tmp, STORE_PATH);
+    } catch (error) {
+      if (isReadOnlyFsError(error)) {
+        throw new Error(
+          "Storage is read-only in this deployment. Configure persistent storage for admin mutations (see README)."
+        );
+      }
+      throw error;
+    }
     return result;
   });
 }
